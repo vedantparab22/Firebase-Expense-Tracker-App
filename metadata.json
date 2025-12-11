@@ -1,0 +1,8 @@
+{
+  "name": "Firebase Expense Tracker App",
+  "description": "A secure, scalable personal finance tool that allows users to log, categorize, and visualize their daily spending data using Google's Firebase backend services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
